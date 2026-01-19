@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スマホ分太 - 最終接続版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app" class="status-waiting">
+        <header>
+            <h1>スマホ分太 Pro</h1>
+            <button id="connectBtn">体重計をスキャンして接続</button>
+        </header>
+
+        <main>
+            <div id="logContainer">
+                <p class="log-title">システムログ:</p>
+                <div id="statusLog">待機中...</div>
+            </div>
+
+            <div class="display-area">
+                <p class="label">重量</p>
+                <div id="weightDisplay">--.-- <span class="unit">kg</span></div>
+                <p class="debug-info">Raw値: <span id="rawVal">0</span></p>
+            </div>
+
+            <div class="rank-area">
+                <p class="label">現在の規格</p>
+                <div id="rankDisplay">--</div>
+            </div>
+            
+            <div class="settings-area">
+                <label>計算補正:</label>
+                <select id="calcMode">
+                    <option value="div20" selected>RENPHO標準 (÷20)</option>
+                    <option value="div100">一般標準 (÷100)</option>
+                    <option value="div10">少数1桁 (÷10)</option>
+                </select>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
